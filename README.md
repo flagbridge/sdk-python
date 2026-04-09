@@ -1,5 +1,7 @@
 # FlagBridge Python SDK
 
+> **Early development.** The API is not stable and breaking changes may occur before v1.0.
+
 Official Python SDK for [FlagBridge](https://github.com/flagbridge/flagbridge).
 
 ## Installation
